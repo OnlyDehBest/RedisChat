@@ -1,0 +1,22 @@
+redis:
+  enabled: false
+  host: "127.0.0.1"
+  port: 25586
+  password: ""
+  use-ssl: false
+  channel: "redischat:messages"
+
+server-name: "server-1"
+
+format: "&8(&7&o{server}&8) • {prefix}{player}&7: &f{message}"
+
+chat:
+  minimessage: false
+  hex-colors: true
+  legacy-colors: true
+
+tab-sync:
+  enabled: true
+  redis-key: "redischat:players"
+
+

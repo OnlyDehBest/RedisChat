@@ -1,0 +1,7 @@
+name: RedisChat
+version: '1.0-ALPHA'
+main: dev.onlynelchilling.redischat.RedisChat
+api-version: '1.21'
+author: onlynelchilling
+softdepend: [LuckPerms]
+
