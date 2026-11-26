@@ -11,6 +11,7 @@ import redis.clients.jedis.JedisClientConfig;
 import redis.clients.jedis.JedisPool;
 import redis.clients.jedis.JedisPoolConfig;
 import redis.clients.jedis.JedisPubSub;
+import redis.clients.jedis.RedisProtocol;
 import redis.clients.jedis.params.ScanParams;
 import redis.clients.jedis.resps.ScanResult;
 
@@ -50,6 +51,7 @@ public final class RedisManager {
         DefaultJedisClientConfig.Builder builder = DefaultJedisClientConfig.builder()
                 .connectionTimeoutMillis(5000)
                 .socketTimeoutMillis(5000)
+                .protocol(RedisProtocol.RESP2)
                 .ssl(config.useSsl());
 
         if (config.redisPassword() != null && !config.redisPassword().isEmpty()) {
