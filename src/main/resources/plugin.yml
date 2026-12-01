@@ -1,7 +1,35 @@
 name: RedisChat
-version: '1.0-ALPHA'
+version: '1.0-SNAPSHOT'
 main: dev.onlynelchilling.redischat.RedisChat
 api-version: '1.21'
 author: onlynelchilling
 softdepend: [LuckPerms]
 
+permissions:
+  redischat.admin:
+    description: Full administration access
+    default: op
+  redischat.bypass.antispam:
+    description: Bypass anti-spam checks
+    default: op
+  redischat.bypass.moderation:
+    description: Bypass chat moderation checks
+    default: op
+  redischat.bypass.colors:
+    description: Allow all chat color formats regardless of config
+    default: op
+  redischat.color.*:
+    description: Allow all chat color formats
+    default: op
+  redischat.color.all:
+    description: Allow all chat color formats
+    default: op
+  redischat.color.minimessage:
+    description: Allow MiniMessage formatting in chat
+    default: false
+  redischat.color.hex:
+    description: Allow HEX formatting in chat
+    default: false
+  redischat.color.legacy:
+    description: Allow legacy formatting in chat
+    default: false

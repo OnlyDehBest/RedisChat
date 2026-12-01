@@ -19,4 +19,24 @@ tab-sync:
   enabled: true
   redis-key: "redischat:players"
 
+anti-spam:
+  enabled: true
+  cooldown-ms: 1500
+  max-messages-per-window: 5
+  window-ms: 10000
+  similarity-threshold: 0.85
+  cooldown-message: "&cPlease wait before sending another message!"
+  rate-limit-message: "&cYou are sending messages too fast!"
+  duplicate-message: "&cPlease do not repeat the same message!"
 
+moderation:
+  enabled: true
+  ml-threshold: 0.72
+  max-caps-ratio: 0.75
+  min-caps-length: 6
+  max-repeated-chars: 5
+  blocked-words:
+    - "free op"
+    - "hack client"
+    - "ddos"
+  blocked-message: "&cYour message was blocked by chat moderation ({reason})."
